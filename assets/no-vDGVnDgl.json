@@ -1,5 +1,5 @@
 {
-  "$schema": "../spec/country.schema.json",
+  "$schema": "country.schema.json",
   "format": 1,
   "id": "no",
   "tag": "no",
